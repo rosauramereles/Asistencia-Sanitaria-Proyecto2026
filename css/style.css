@@ -1,0 +1,173 @@
+/* ===== ESTILOS EXACTOS TIPO BOCETO - VERDE MILITAR COMPLETO ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #72824b !important; /* Verde oliva/militar de fondo completo */
+  color: #1a2412;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Contenedor sin tarjeta blanca */
+.app-container {
+  width: 100%;
+  max-width: 380px;
+  text-align: left;
+  padding: 10px;
+}
+
+/* Ocultar/Mostrar pantallas */
+.hidden {
+  display: none !important;
+}
+
+/* Titular Principal Decorativo */
+.brand {
+  margin-bottom: 24px;
+}
+
+.logo-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #1a2412;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.logo-title-sm {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-style: italic;
+  color: #1a2412;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  color: #2b3a20;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.section-subtitle {
+  font-family: 'Playfair Display', serif;
+  color: #1a2412;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+/* Botones Verde Militar */
+.role-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.btn-military {
+  background-color: #556338;
+  color: #ffffff;
+  border: 1.5px solid #3d4924;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-military:hover {
+  background-color: #48542e;
+}
+
+.btn-military-outline {
+  background-color: #556338;
+  color: #ffffff;
+  border: 1.5px solid #3d4924;
+}
+
+.btn-military-outline:hover {
+  background-color: #48542e;
+}
+
+/* Botón de Volver */
+.btn-back {
+  background-color: #556338;
+  border: 1px solid #3d4924;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+/* Campos de Formulario encuadrados como el boceto */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2b3a20;
+  margin-bottom: 4px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #3d4924;
+  border-radius: 8px;
+  background-color: #556338;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+.form-group input::placeholder {
+  color: #c2ceab;
+}
+
+.form-group input:focus {
+  outline: none;
+  background-color: #4d5a32;
+  border-color: #1a2412;
+}
+
+/* Enlaces */
+.switch-auth {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #1a2412;
+  font-weight: 600;
+}
+
+.switch-auth a {
+  color: #2e7a68;
+  text-decoration: underline;
+  font-weight: 700;
+}
