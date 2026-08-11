@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Postulación</title>
+    <!-- Vinculación del archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="containerFamiliar">
+        <div class="header">
+            <h1>Formulario familiar</h1>
+            <p>Completa tus datos personales e indícanos qué estás buscando.</p>
+        </div>
+
+        <form action="#" method="POST">
+            
+            <!-- Nombre Completo -->
+            <div class="form-group">
+                <label for="fullname">Nombre Completo</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Ej: Ismael Rodrigo Messi" required>
+            </div>
+
+            <!-- DNI y Gmail -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="dni">DNI / Documento</label>
+                    <input type="text" id="dni" name="dni" placeholder="Ej: 12345678" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Gmail</label>
+                    <input type="email" id="email" name="email" placeholder="usuario@gmail.com" required>
+                </div>
+            </div>
+
+            <!-- Dirección -->
+            <div class="form-group">
+                <label for="address">Dirección de Domicilio</label>
+                <input type="text" id="address" name="address" placeholder="Ej: salta 3945" required>
+            </div>
+
+            <!-- Tipo de Interés / Vacante -->
+            <div class="form-group">
+                <label for="vacancy_type">¿Qué estás buscando?</label>
+                <select id="vacancy_type" name="vacancy_type" required>
+                    <option value="" disabled selected>Selecciona una opción...</option>
+                    <option value="asistencia_medica">Asistencia Sanitaria / Médica</option>
+                    <option value="administracion">Acompañante </option>
+                    <option value="mantenimiento">Mantenimiento y Servicios</option>
+                    <option value="otro">Otra vacante / Consulta general</option>
+                </select>
+            </div>
+
+            <!-- Información Adicional -->
+            <div class="form-group">
+                <label for="additional_info">Información Adicional o Detalles</label>
+                <textarea id="additional_info" name="additional_info" placeholder="Describe brevemente tus expectativas, experiencia previa, disponibilidad horaria o lo que estás buscando..."></textarea>
+                <p class="help-text">Opcional: Aporta detalles relevantes para procesar mejor tu solicitud.</p>
+            </div>
+
+            <!-- Botón de Envío -->
+            <button type="submit" class="btn-submit">Enviar Solicitud</button>
+        </form>
+
+        <div class="footer-note">
+            Tus datos serán tratados de forma confidencial conforme a las políticas de privacidad.
+        </div>
+    </div>
+
+</body>
+</html>

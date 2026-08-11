@@ -1,11 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistencia Sanitaria</title>
+
+  <!-- Fuentes: Tipografía decorativa itálica estilo Instagram -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    Proyecto 
+
+  <main class="app-container">
+
+    <!-- 1. SELECCIÓN DE ROL (INICIO) -->
+    <section id="pantalla-inicio" class="step-screen active">
+      <div class="brand">
+        <h1 class="logo-title">Asistencia Sanitaria</h1>
+        <p class="tagline">¿Cómo querés ingresar?</p>
+      </div>
+
+      <div class="role-selector">
+        <button class="btn btn-military" onclick="seleccionarRol('familiar')">
+          <span class="icon">👤</span> Soy Familiar / Tutor
+        </button>
+        <button class="btn btn-military-outline" onclick="seleccionarRol('asistente')">
+          <span class="icon">🩺</span> Soy Asistente Sanitario
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. LOGIN -->
+    <section id="pantalla-login" class="step-screen hidden">
+      <button class="btn-back" onclick="volverInicio()">← Volver</button>
+      
+      <div class="brand">
+        <h1 class="logo-title-sm">Asistencia Sanitaria</h1>
+        <h2 id="login-titulo" class="section-subtitle">Iniciar Sesión</h2>
+      </div>
+
+      <form id="form-login" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label for="login-email">Correo Electrónico</label>
+          <input type="email" id="login-email" required placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Contraseña</label>
+          <input type="password" id="login-password" required placeholder="••••••••">
+        </div>
+
+        <button type="submit" class="btn btn-military">Ingresar</button>
+      </form>
+
+      <p class="switch-auth">
+        ¿No tenés cuenta? 
+        <a href="#" onclick="mostrarRegistro()">Registrate acá</a>
+      </p>
+    </section>
+
+    <!-- 3. REGISTRO -->
+    <section id="pantalla-registro" class="step-screen hidden">
+      <button class="btn-back" onclick="volverLogin()">← Volver al login</button>
+      
+      <div class="brand">
+        <h1 class="logo-title-sm">Asistencia Sanitaria</h1>
+        <h2 id="registro-titulo" class="section-subtitle">Crear Cuenta</h2>
+      </div>
+
+      <form id="form-registro" onsubmit="handleRegistro(event)">
+        <div class="form-group">
+          <label for="reg-email">Correo Electrónico</label>
+          <input type="email" id="reg-email" required placeholder="correo@ejemplo.com">
+        </div>
+
+        <div class="form-group">
+          <label for="reg-password">Contraseña</label>
+          <input type="password" id="reg-password" required placeholder="••••••••">
+        </div>
+
+        <button type="submit" class="btn btn-military">Registrarse</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
 </body>
 </html>
